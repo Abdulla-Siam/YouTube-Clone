@@ -134,3 +134,54 @@ aside{
 .bar img{
     width: 30px;
 }
+
+/* Main Card Section */
+
+main{
+    min-height: 100vh;
+    background: rgb(240, 238, 238);
+    border-top-left-radius: 10px;
+}
+
+.card-content{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(320px, 1fr));
+}
+
+.card{
+    padding: 10px;
+    max-width: 320px;
+    display: flex;
+    flex-direction: column;
+}
+
+.pic{
+    border-radius: 16px;
+}
+
+.avatar{
+    padding: 10px;
+    display: flex;
+    gap: 5px;
+}
+
+.card h3{
+    font-size: 20px;
+}
+
+.text{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.channel{
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.status{
+    display: flex;
+    font-size: 14px;
+    gap: 10px;
+}
